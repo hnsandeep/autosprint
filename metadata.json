@@ -1,0 +1,6 @@
+{
+  "name": "AutoSprint",
+  "description": "AI-powered productivity companion that turns vague tasks and looming deadlines into prioritized micro-actions plus scheduled focus sprints.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
